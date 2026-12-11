@@ -1,0 +1,270 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #111;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+}
+
+.logo span {
+    color: #e6a23c;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.navbar ul a:hover {
+    color: #e6a23c;
+}
+
+.cart-btn {
+    background: #e6a23c;
+    color: #111;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero {
+    height: 500px;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.2)),
+    url("https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1600")
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.subtitle {
+    color: #e6a23c;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e6a23c;
+    color: #111;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+.produk-section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.produk-section h2,
+.about h2,
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.deskripsi {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.filter {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter input,
+.filter select {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.produk {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,.08);
+    transition: .3s;
+    text-align: left;
+}
+
+.produk:hover {
+    transform: translateY(-7px);
+}
+
+.produk img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.produk-info {
+    padding: 18px;
+}
+
+.produk-info h3 {
+    margin-bottom: 10px;
+}
+
+.harga {
+    color: #d58b20;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.produk-info button {
+    width: 100%;
+    background: #111;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.produk-info button:hover {
+    background: #e6a23c;
+    color: #111;
+}
+
+.about, .contact {
+    text-align: center;
+    padding: 65px 10%;
+    background: white;
+}
+
+.about p, .contact p {
+    max-width: 650px;
+    margin: 15px auto 25px;
+    line-height: 1.8;
+    color: #666;
+}
+
+.contact {
+    background: #eee;
+}
+
+footer {
+    background: #111;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+@media(max-width: 900px) {
+    .produk-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media(max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar ul a {
+        font-size: 12px;
+    }
+
+    .produk-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        height: 420px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .filter {
+        flex-direction: column;
+    }
+
+    .filter input,
+    .filter select {
+        width: 100%;
+    }
+}

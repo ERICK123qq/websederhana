@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MENSTYLE STORE - Fashion Pria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MENSTYLE<span>.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+
+            <button class="cart-btn" onclick="lihatKeranjang()">
+                🛒 Keranjang (<span id="jumlah">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">NEW COLLECTION 2026</p>
+            <h1>STYLE YOUR<br>EVERYDAY LOOK</h1>
+            <p>
+                Temukan koleksi fashion pria terbaru.
+                Tampil keren, nyaman dan percaya diri.
+            </p>
+            <a href="#produk" class="btn">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <section class="produk-section" id="produk">
+        <h2>Koleksi Produk</h2>
+        <p class="deskripsi">Pilihan fashion terbaik untuk pria modern.</p>
+
+        <div class="filter">
+            <input type="text" id="search"
+            placeholder="Cari produk..." oninput="tampilkanProduk()">
+
+            <select id="kategori" onchange="tampilkanProduk()">
+                <option value="Semua">Semua Produk</option>
+                <option value="Baju">Baju</option>
+                <option value="Celana">Celana</option>
+            </select>
+        </div>
+
+        <div class="produk-container" id="produk-list"></div>
+    </section>
+
+    <section class="about" id="tentang">
+        <h2>Tentang MENSTYLE</h2>
+        <p>
+            MENSTYLE adalah toko fashion pria yang menyediakan
+            berbagai pilihan baju dan celana dengan desain modern,
+            kualitas terbaik dan harga terjangkau.
+        </p>
+    </section>
+
+    <section class="contact" id="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>Ingin bertanya tentang produk kami?</p>
+        <a href="https://wa.me/6281234567890" class="btn">
+            Hubungi WhatsApp
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 MENSTYLE STORE. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
